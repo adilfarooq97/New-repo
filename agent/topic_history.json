@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Optimizing Angular Router Performance with Route Preloading Strategies",
-    "timestamp": "2026-10-09T17:11:08.576279"
-  },
-  {
     "topic": "Using OnPush Change Detection with Immutable Data Structures in Angular",
     "timestamp": "2026-10-10T16:51:53.971659"
   },
@@ -198,5 +194,9 @@
   {
     "topic": "Leveraging CSS Containment for Enhanced Layout Performance in Web Apps",
     "timestamp": "2026-11-28T13:49:05.318019"
+  },
+  {
+    "topic": "Implementing Type-Safe Event Handling in React with TypeScript",
+    "timestamp": "2026-11-29T13:55:34.787790"
   }
 ]
