@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Utilizing TypeScript Advanced Types for Improved API Response Handling",
-    "timestamp": "2026-10-13T15:28:58.794015"
-  },
-  {
     "topic": "Strategies for Writing Maintainable Unit Tests in Angular Applications",
     "timestamp": "2026-10-14T09:53:24.233159"
   },
@@ -198,5 +194,9 @@
   {
     "topic": "Optimizing Angular Module Structure for Scalability and Maintainability",
     "timestamp": "2026-12-01T23:23:10.933201"
+  },
+  {
+    "topic": "Using Angular's ChangeDetectionStrategy.OnPush for Dynamic List Rendering Efficiency",
+    "timestamp": "2026-12-03T04:31:18.172871"
   }
 ]
