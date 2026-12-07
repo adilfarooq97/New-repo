@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Utilizing Landmark Roles for Improved Screen Reader Navigation in HTML",
-    "timestamp": "2026-10-17T08:58:01.394760"
-  },
-  {
     "topic": "Designing a Tailwind CSS Scale Utility for Responsive Typography",
     "timestamp": "2026-10-18T09:17:00.719165"
   },
@@ -198,5 +194,9 @@
   {
     "topic": "Creating Custom Angular Test Bed Configurations for Isolated Component Testing",
     "timestamp": "2026-12-06T14:07:56.220006"
+  },
+  {
+    "topic": "Leveraging CSS Grid for Simplified Layout Management in React Applications",
+    "timestamp": "2026-12-07T16:40:30.290925"
   }
 ]
