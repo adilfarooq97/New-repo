@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Optimizing Image Formats for Performance in Frontend Development",
-    "timestamp": "2026-10-20T09:45:45.005086"
-  },
-  {
     "topic": "Creating Custom TypeScript Utility Types for Form Validation in React",
     "timestamp": "2026-10-21T09:47:18.549730"
   },
@@ -198,5 +194,9 @@
   {
     "topic": "Enhancing Form Accessibility with ARIA Labels and Semantic HTML",
     "timestamp": "2026-12-09T18:38:33.609138"
+  },
+  {
+    "topic": "Creating a Tailwind CSS Design System for Styled Modal Components",
+    "timestamp": "2026-12-10T20:34:02.373872"
   }
 ]
