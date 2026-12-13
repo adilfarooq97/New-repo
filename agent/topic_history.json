@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Creating a Modular Navigation System with Angular Router and Feature Modules",
-    "timestamp": "2026-10-23T09:43:00.720107"
-  },
-  {
     "topic": "Leveraging Angular Service Workers for Enhanced Application Performance",
     "timestamp": "2026-10-24T09:15:16.910119"
   },
@@ -198,5 +194,9 @@
   {
     "topic": "Using Intersection Observer for Efficient Image Lazy Loading",
     "timestamp": "2026-12-12T20:20:40.638023"
+  },
+  {
+    "topic": "Using TypeScript to Build Type-Safe Custom Hooks in React",
+    "timestamp": "2026-12-13T19:40:46.326138"
   }
 ]
