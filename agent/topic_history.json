@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Testing Angular Component Styles with Automated Visual Regression Tools",
-    "timestamp": "2026-10-27T10:10:08.718153"
-  },
-  {
     "topic": "Utilizing Visual Studio Code Extensions to Boost Frontend Development Efficiency",
     "timestamp": "2026-10-28T10:56:25.914832"
   },
@@ -198,5 +194,9 @@
   {
     "topic": "Optimizing Angular Router Performance with Route Preloading Strategies",
     "timestamp": "2026-12-17T11:25:11.319224"
+  },
+  {
+    "topic": "Implementing RxJS Subject for State Management in React Applications",
+    "timestamp": "2026-12-18T10:55:04.637058"
   }
 ]
