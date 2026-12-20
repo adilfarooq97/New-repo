@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Implementing Error Boundaries for Robust React User Interfaces",
-    "timestamp": "2026-10-29T11:13:49.640305"
-  },
-  {
     "topic": "Using `<main>` and `<footer>` for Improved Page Structure and Accessibility",
     "timestamp": "2026-10-30T11:08:41.466233"
   },
@@ -198,5 +194,9 @@
   {
     "topic": "Utilizing TypeScript Mapped Types for Flexible Component Props in React",
     "timestamp": "2026-12-19T10:26:32.155034"
+  },
+  {
+    "topic": "Creating Effective Mock Services for Angular Unit Testing",
+    "timestamp": "2026-12-20T10:32:24.173188"
   }
 ]
