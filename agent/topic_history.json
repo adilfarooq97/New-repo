@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Using `<main>` and `<footer>` for Improved Page Structure and Accessibility",
-    "timestamp": "2026-10-30T11:08:41.466233"
-  },
-  {
     "topic": "Creating Responsive Tailwind CSS Cards with Dynamic Content Adjustment",
     "timestamp": "2026-10-31T10:42:01.636995"
   },
@@ -198,5 +194,9 @@
   {
     "topic": "Creating Effective Mock Services for Angular Unit Testing",
     "timestamp": "2026-12-20T10:32:24.173188"
+  },
+  {
+    "topic": "Integrating Visual Regression Testing into Your Frontend Development Workflow",
+    "timestamp": "2026-12-21T12:32:04.658405"
   }
 ]
