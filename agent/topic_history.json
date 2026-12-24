@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Optimizing CSS-in-JS for Performance in React Applications",
-    "timestamp": "2026-11-02T13:00:17.574829"
-  },
-  {
     "topic": "TypeScript Decorators for Enhanced Component Metadata in Angular Applications",
     "timestamp": "2026-11-03T12:33:59.408699"
   },
@@ -198,5 +194,9 @@
   {
     "topic": "Using Landmark Roles to Enhance Navigation in Semantic HTML",
     "timestamp": "2026-12-23T12:10:58.483458"
+  },
+  {
+    "topic": "Designing Custom Tailwind CSS Breakpoints for Responsive Component Variants",
+    "timestamp": "2026-12-24T12:03:38.843260"
   }
 ]
