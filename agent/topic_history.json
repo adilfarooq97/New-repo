@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Designing Adaptive User Interfaces for Different Screen Sizes and Contexts",
-    "timestamp": "2026-11-04T12:43:54.874057"
-  },
-  {
     "topic": "Creating a Modular State Management System with NgRx in Angular",
     "timestamp": "2026-11-05T12:53:17.125074"
   },
@@ -198,5 +194,9 @@
   {
     "topic": "Optimizing React Component Structure with Atomic Design Principles",
     "timestamp": "2026-12-25T11:54:22.384419"
+  },
+  {
+    "topic": "Optimizing SVG Loading Times for Improved Frontend Performance",
+    "timestamp": "2026-12-26T11:24:39.683169"
   }
 ]
