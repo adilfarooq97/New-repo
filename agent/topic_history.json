@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Creating a Modular State Management System with NgRx in Angular",
-    "timestamp": "2026-11-05T12:53:17.125074"
-  },
-  {
     "topic": "Effective Change Detection Strategies for Angular Component Performance",
     "timestamp": "2026-11-06T12:39:32.099663"
   },
@@ -198,5 +194,9 @@
   {
     "topic": "Optimizing SVG Loading Times for Improved Frontend Performance",
     "timestamp": "2026-12-26T11:24:39.683169"
+  },
+  {
+    "topic": "Implementing Type Safety for CSS-in-JS with TypeScript in Frontend Apps",
+    "timestamp": "2026-12-27T11:32:46.932149"
   }
 ]
