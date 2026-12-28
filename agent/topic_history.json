@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Effective Change Detection Strategies for Angular Component Performance",
-    "timestamp": "2026-11-06T12:39:32.099663"
-  },
-  {
     "topic": "Implementing RxJS Operators for Debouncing User Input in Angular Forms",
     "timestamp": "2026-11-07T11:26:14.573450"
   },
@@ -198,5 +194,9 @@
   {
     "topic": "Implementing Type Safety for CSS-in-JS with TypeScript in Frontend Apps",
     "timestamp": "2026-12-27T11:32:46.932149"
+  },
+  {
+    "topic": "Designing Contextual Help Tooltips for User Navigation in Applications",
+    "timestamp": "2026-12-28T13:50:44.041947"
   }
 ]
