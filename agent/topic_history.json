@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Automating Angular Component Tests with Cypress for Enhanced Maintainability",
-    "timestamp": "2026-11-09T13:31:43.288455"
-  },
-  {
     "topic": "Enhancing Developer Productivity with Automated CSS Variables Management",
     "timestamp": "2026-11-10T13:14:08.729822"
   },
@@ -198,5 +194,9 @@
   {
     "topic": "Minimizing Change Detection Cycles in Angular Components for Performance Boost",
     "timestamp": "2026-12-30T12:29:22.971486"
+  },
+  {
+    "topic": "Debouncing User Input with RxJS for Improved Search Functionality",
+    "timestamp": "2026-12-31T12:50:48.945003"
   }
 ]
