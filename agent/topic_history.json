@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Building Reliable User Interfaces with Accessibility-Focused Color Contrast Tools",
-    "timestamp": "2026-11-11T12:20:15.953246"
-  },
-  {
     "topic": "Creating Accessible Data Tables with Semantic HTML and ARIA Attributes",
     "timestamp": "2026-11-12T13:29:41.618413"
   },
@@ -198,5 +194,9 @@
   {
     "topic": "Implementing TypeScript Utility Types for Enhanced Component Flexibility",
     "timestamp": "2027-01-01T13:21:46.279016"
+  },
+  {
+    "topic": "Using Jasmine Spies for Effective Mocking in Angular Component Tests",
+    "timestamp": "2027-01-02T11:53:59.885519"
   }
 ]
